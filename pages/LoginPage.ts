@@ -37,6 +37,13 @@ get errorMessage(): Locator {
   return this.page.locator('.alert-danger');
 }
 
+get logoutLink(): Locator {
+  return this.page.getByRole('link', { name: /logout/i });
+}
+
+get myAccountHeading(): Locator {
+  return this.page.getByRole('heading', { name: /my account/i }).first();
+}
 
 
 async openLogin(): Promise<void> {
@@ -58,4 +65,9 @@ async openLogin(): Promise<void> {
     await this.pageBody.waitFor({ state: 'visible' });
     return (await this.pageBody.textContent()) ?? '';
   }
+  async logout(): Promise<void> {
+  await this.logoutLink.waitFor({ state: 'visible' });
+  await this.logoutLink.click();
+}
+
 }

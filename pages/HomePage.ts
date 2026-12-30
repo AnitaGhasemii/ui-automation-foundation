@@ -23,6 +23,10 @@ export class HomePage {
   get cartBadge(): Locator {
     return this.page.locator('a[href*="cart" i]').first();
   }
+  get pageTitle(): Promise<string> {
+  return this.page.title();
+}
+
 
   // --- متدهای عملیاتی ---
   async navigate(): Promise<void> {

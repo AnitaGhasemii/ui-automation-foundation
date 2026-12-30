@@ -26,4 +26,9 @@ export class ProductPage {
     await this.productTitle.waitFor({ state: 'visible' });
     return (await this.productTitle.textContent()) ?? '';
   }
+    async openFirstProduct(): Promise<void> {
+    await this.page.locator('#mz-product-grid-image-43').waitFor({ state: 'visible' });
+    await this.page.locator('#mz-product-grid-image-43').click();
+  }
+
 }
