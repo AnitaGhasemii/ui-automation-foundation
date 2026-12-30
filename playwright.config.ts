@@ -51,6 +51,19 @@ export default defineConfig({
       name: 'webkit',
       use: { ...devices['Desktop Safari'] },
     },
+    {
+  name: 'desktop',
+  use: { ...devices['Desktop Chrome'], viewport: { width: 1920, height: 1080 } },
+},
+{
+  name: 'tablet',
+  use: { ...devices['iPad'] },
+},
+{
+  name: 'mobile',
+  use: { ...devices['iPhone SE'] },
+}
+
 
     /* Test against mobile viewports. */
     // {
