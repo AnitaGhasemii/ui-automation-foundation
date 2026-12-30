@@ -1,7 +1,6 @@
-# UI Test Automation Foundation — My First Automation Project
+# UI Test Automation Foundation
 
-This repository is my **first UI test automation project**, built as part of the **IKIU Software Testing Mentorship (Task 7)**.  
-The goal was to build a maintainable, professional end-to-end (E2E) test automation framework from scratch against a real demo e-commerce website: [LambdaTest E-Commerce Playground](https://ecommerce-playground.lambdatest.io/).
+End-to-end (E2E) UI test automation framework built with **Playwright** and **TypeScript** as part of the **IKIU Software Testing Mentorship (Task 7)**, targeting the [LambdaTest E-Commerce Playground](https://ecommerce-playground.lambdatest.io/).
 
 ---
 
